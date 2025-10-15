@@ -1,0 +1,6 @@
+numpy>=1.21.0
+torch>=1.10.0
+scikit-learn>=1.0.0
+xarray>=0.20.0
+netCDF4>=1.5.7
+tqdm>=4.62.0
