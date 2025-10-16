@@ -277,7 +277,7 @@ if __name__ == "__main__":
     gdal.PushErrorHandler('CPLQuietErrorHandler')
 
     # Ocean DEM file path
-    dem_file = "/data/yangchaofan/runV2/GEBCO_2024_evaluation_Ocean.tif"  # Replace with your file path
+    dem_file = "your_path"  # Replace with your file path
 
     # Try using batch processing method
     try:
@@ -300,3 +300,4 @@ if __name__ == "__main__":
     print("\nReference value comparison:")
     print("Estimated global ocean volume is approximately 1.335×10^9 cubic kilometers")
     print(f"Difference between calculated result and reference value: {abs(volume_km3 - 1.335e9)/1.335e9*100:.2f}%")
+
